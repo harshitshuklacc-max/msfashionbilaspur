@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-mono: "Space Grotesk", monospace;
+
+  /* Editorial Golden Luxury Palette */
+  --color-gold-50: #fefdf6;
+  --color-gold-100: #faf6de;
+  --color-gold-200: #f3ecbe;
+  --color-gold-300: #ebd893;
+  --color-gold-400: #e0be62;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #b89129;
+  --color-gold-700: #94711e;
+  --color-gold-800: #705216;
+  --color-gold-900: #4c360f;
+}
+
+/* Base custom styles to reinforce luxury branding */
+@layer base {
+  body {
+    background-color: #050505;
+    background-image: 
+      radial-gradient(circle at 10% 20%, rgba(212, 175, 55, 0.05) 0%, transparent 40%),
+      radial-gradient(circle at 90% 80%, rgba(184, 145, 41, 0.04) 0%, transparent 50%),
+      radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.01) 0%, transparent 80%);
+    background-attachment: fixed;
+    color: #f7f7f7;
+    font-family: var(--font-sans);
+  }
+
+  /* Custom premium scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080808;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #222222;
+    border-radius: 99px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold-600);
+  }
+}
+
+/* Premium utility styles */
+.luxury-glass {
+  background: rgba(10, 10, 10, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.luxury-glass-gold {
+  background: rgba(15, 12, 8, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.18);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.15);
+}
+
+.gold-glow-intense {
+  box-shadow: 0 0 35px rgba(212, 175, 55, 0.3);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Luxury card 3D transforms */
+.luxury-3d-card {
+  transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.6s ease;
+  transform-style: preserve-3d;
+}
+
+.luxury-3d-card:hover {
+  transform: translateY(-8px) rotateX(4deg) rotateY(-4deg);
+  box-shadow: 0 20px 40px rgba(212, 175, 55, 0.12);
+}
+
+/* Subtle Shimmer Animation */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-bg {
+  background: linear-gradient(90deg, rgba(23,23,23,0) 0%, rgba(212,175,55,0.1) 50%, rgba(23,23,23,0) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite linear;
+}

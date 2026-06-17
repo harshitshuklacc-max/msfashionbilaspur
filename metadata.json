@@ -1,0 +1,6 @@
+{
+  "name": "MS Fashion Shop",
+  "description": "Ultra-modern luxury e-commerce website for MS Fashion Shop, Bilaspur, Chhattisgarh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
